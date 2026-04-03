@@ -1,0 +1,47 @@
+### 1. Получить все посты (пусто)
+GET http://localhost:9999/api/posts
+
+### 2. Создать пост 1
+POST http://localhost:9999/api/posts
+Content-Type: application/json
+
+{
+  "id": 0,
+  "content": "Первый пост"
+}
+
+### 3. Создать пост 2
+POST http://localhost:9999/api/posts
+Content-Type: application/json
+
+{
+  "id": 0,
+  "content": "Второй пост"
+}
+
+### 4. Получить все посты (2 поста)
+GET http://localhost:9999/api/posts
+
+### 5. Получить пост по id=1
+GET http://localhost:9999/api/posts/1
+
+### 6. Обновить пост id=1
+POST http://localhost:9999/api/posts
+Content-Type: application/json
+
+{
+  "id": 1,
+  "content": "Обновленный первый пост"
+}
+
+### 7. Получить обновленный пост
+GET http://localhost:9999/api/posts/1
+
+### 8. Удалить пост id=2
+DELETE http://localhost:9999/api/posts/2
+
+### 9. Получить все посты (остался только id=1)
+GET http://localhost:9999/api/posts
+
+### 10. Попробовать получить удаленный пост (ошибка 404)
+GET http://localhost:9999/api/posts/2
